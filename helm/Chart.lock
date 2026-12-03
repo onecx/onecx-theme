@@ -4,12 +4,12 @@ dependencies:
   version: 0.4.0
 - name: onecx-theme-svc
   repository: oci://ghcr.io/onecx/charts
-  version: 1.15.0-rc.10
+  version: 1.15.0-rc.11
 - name: onecx-theme-bff
   repository: oci://ghcr.io/onecx/charts
   version: 1.14.0-rc.9
 - name: onecx-theme-ui
   repository: oci://ghcr.io/onecx/charts
   version: 1.14.0-rc.10
-digest: sha256:5d3d86c394166b99703311ebdcbef7f04d6a2e772f74888dd71c6ec57fcb900f
-generated: "2026-12-03T11:33:23.768856378Z"
+digest: sha256:6e6c8394f5fd36c1b133568a6e8ffd259f7100ed5365766aa60ffdd33e8dc34e
+generated: "2026-12-03T12:24:21.031445379Z"
