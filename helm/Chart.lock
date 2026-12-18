@@ -10,6 +10,6 @@ dependencies:
   version: 1.14.0-rc.19
 - name: onecx-theme-ui
   repository: oci://ghcr.io/onecx/charts
-  version: 1.14.0-rc.18
-digest: sha256:4660dbf48e27d0efae8498df3b5b9d9beaf7914fc35aff55eafb082ed8f8cb40
-generated: "2026-12-18T09:40:12.88581652Z"
+  version: 1.14.0-rc.19
+digest: sha256:0fb60c8659649c6816e9cd77e5425332d0bc2d11c676521050b7cac34c07587c
+generated: "2026-12-18T12:07:59.54022331Z"
