@@ -7,9 +7,9 @@ dependencies:
   version: 1.15.0-rc.21
 - name: onecx-theme-bff
   repository: oci://ghcr.io/onecx/charts
-  version: 1.14.0-rc.17
+  version: 1.14.0-rc.18
 - name: onecx-theme-ui
   repository: oci://ghcr.io/onecx/charts
   version: 1.14.0-rc.18
-digest: sha256:1547fa2459a2169300719865de4557b90f8710e3ece590e6eb4b1f583c1b43a8
-generated: "2026-12-17T11:07:58.91823789Z"
+digest: sha256:85b35cab50f8bdd5e4a0919ad29cf0ab03318c08f5eaf2a38e43c4a0531d277f
+generated: "2026-12-18T04:37:42.879947142Z"
